@@ -1,4 +1,4 @@
-﻿# ORBIT 53
+# ORBIT 53
 
 **Wireless Mobile Control Center**
 
@@ -20,15 +20,15 @@ GitHub: [chsubhan53](https://github.com/chsubhan53)
 - Laptop Audio / Mobile Audio selection
 - Network scan reports
 
-Some Android features require a compatible Android device and separately installed Android Platform Tools (ADB) and scrcpy.
+Android connection and screen mirroring use the required ADB and scrcpy tools. The automatic Windows installer installs and verifies these tools.
 
 ## Requirements
 
 - Windows 10 or later
 - Python 3.12
 - PySide6
-- Android Platform Tools (ADB), optional
-- scrcpy, optional
+- Android Platform Tools (ADB), required
+- scrcpy, required
 
 ## Installation
 
@@ -63,7 +63,7 @@ If Windows blocks script execution, the command above runs the script with a tem
 1. Enable Developer Options on your own Android device.
 2. Enable USB debugging or Wireless debugging.
 3. Connect or pair the device using its displayed pairing instructions.
-4. Install ADB and scrcpy if you want Android connection and screen-mirroring features.
+4. Run INSTALL-ORBIT53.bat to install the required ADB and scrcpy tools.
 5. Only connect to devices you own or are authorized to manage.
 
 ## Dependencies
@@ -74,7 +74,7 @@ Install Python dependencies using:
 py -3.12 -m pip install -r requirements.txt
 ```
 
-ADB and scrcpy are optional external tools and are not installed by pip.
+ADB and scrcpy are required external tools. The automatic Windows installer installs them through the official WinGet scrcpy package.
 
 ## Project Structure
 
@@ -125,4 +125,4 @@ Internet access is required for downloading Python and Python packages. Windows 
 
 If automatic Python installation is unavailable, install Python 3.12 manually and run the installer again.
 
-ADB and scrcpy are optional tools for Android connection and screen mirroring. They are not installed by this setup script.
+ADB and scrcpy are required tools for Android connection and screen mirroring. The automatic Windows setup installs and verifies both tools.

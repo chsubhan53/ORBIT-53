@@ -39,3 +39,6 @@ ORBIT53_Dashboard-Before-*.py
 
 # Private local settings
 config/settings.json
+
+# Generated local hidden launcher
+START-ORBIT53.vbs
