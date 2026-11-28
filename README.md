@@ -112,3 +112,17 @@ Copy-Item .\config\settings.example.json .\config\settings.json
 ```
 
 Your local `config/settings.json` is excluded from Git tracking.
+
+## Automatic Windows Installation
+
+1. Download the repository ZIP from GitHub and extract it.
+2. Open the extracted `ORBIT 53` folder.
+3. Double-click `INSTALL-ORBIT53.bat`.
+4. The setup checks for Python 3.12. If missing, it attempts installation through Windows Package Manager (winget).
+5. It installs Python dependencies, checks the dashboard, and creates an `ORBIT 53` Desktop shortcut.
+
+Internet access is required for downloading Python and Python packages. Windows may ask for permission during installation.
+
+If automatic Python installation is unavailable, install Python 3.12 manually and run the installer again.
+
+ADB and scrcpy are optional tools for Android connection and screen mirroring. They are not installed by this setup script.
