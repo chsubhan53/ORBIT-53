@@ -1,0 +1,11 @@
+﻿{
+    "ProjectName":  "ORBIT 53",
+    "Version":  "1.0.0",
+    "AutoConnect":  false,
+    "NetworkDiscovery":  true,
+    "AndroidMinimum":  1,
+    "Theme":  "dark",
+    "dashboard":  {
+
+                  }
+}

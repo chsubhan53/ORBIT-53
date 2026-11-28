@@ -1,0 +1,41 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data and generated reports
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+backups/*
+!backups/.gitkeep
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+
+# ORBIT 53 local backups
+ORBIT53_Dashboard-Before-*.py
+*.log
+*.csv
+*.jsonl
+
+# Local configuration (review before publishing)
+
+# Private local settings
+config/settings.json
